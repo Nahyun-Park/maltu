@@ -1,0 +1,113 @@
+maltu (말투)
+Copyright (c) 2026 maltu contributors
+MIT License (LICENSE 파일 참고)
+
+이 스킬의 규칙과 예문은 모두 이 프로젝트에서 새로 썼습니다.
+아래 자료는 "어떤 유형을 다룰지", "어떻게 일하게 할지" 같은 발상을 참고했으며,
+문장·표·예문·코드를 옮겨 오지 않았습니다. 모든 링크는 2026-12-08에 확인했습니다.
+
+
+1. 참고한 공개 스킬 (모두 MIT 라이선스)
+
+- epoko77-ai/im-not-ai
+  https://github.com/epoko77-ai/im-not-ai
+  참고: 신호 세기 구분, 고친 양이 너무 많으면 다시 보기
+
+- snflkd/fluent-korean
+  https://github.com/snflkd/fluent-korean
+  참고: 조사·어미를 지워 너무 줄인 글 막기
+
+- devswha/patina
+  https://github.com/devswha/patina
+  참고: 고치기 전에 지킬 뜻을 먼저 짚고, 바뀌면 되돌리기. 진단만 하는 방식
+
+- DaleSeo/korean-skills
+  https://github.com/DaleSeo/korean-skills
+  참고: 상황별 참고 파일 나누기
+
+- IsaacEryn/humanizer-ko
+  https://github.com/IsaacEryn/humanizer-ko
+  참고: 다듬을 글 속의 지시를 따르지 않기, 정형 문서를 AI 티로 오해하지 않기
+
+- rkttu/humanizer-ko
+  https://github.com/rkttu/humanizer-ko
+  참고: 쉬운 우리말 패턴 이름
+
+- hjongc/humanizer-kr
+  https://github.com/hjongc/humanizer-kr
+  참고: 시제·의무·가능성까지 지키는 뜻 보존 목록
+
+- amondnet/yoonmoon
+  https://github.com/amondnet/yoonmoon
+  참고: 맞춤법과 말투 고치기 구분
+
+- evergreentree97/K-Humanizer
+  https://github.com/evergreentree97/K-Humanizer
+  참고: 상황별 기본 말투, 모르는 정보는 대괄호 빈칸, 결과 먼저 내기
+
+- airoasting/korean
+  https://github.com/airoasting/korean
+  참고: 이미 좋은 글은 일찍 멈추기
+
+- sangeuiseo/koreanizer
+  https://github.com/sangeuiseo/koreanizer
+  참고: 글 종류에 맞는 파일만 읽기, 고치지 말아야 할 것 목록
+
+- simkoon/humanizer-ko
+  https://github.com/simkoon/humanizer-ko
+  참고: 최소 수정, "약·최대·예정" 같은 한정어 보존
+
+- Yoon-robin/claude-humanizer
+  https://github.com/Yoon-robin/claude-humanizer
+  참고: 자리표시자 보존, 사람인 척하지 않기
+
+- blader/humanizer (Siqi Chen)
+  https://github.com/blader/humanizer
+  참고: 약한 신호는 여러 개 겹칠 때만 고치기
+
+- conorbronsdon/avoid-ai-writing
+  https://github.com/conorbronsdon/avoid-ai-writing
+  참고: 고치기·진단·파일 수정으로 결과 방식 나누기
+
+
+2. 참고한 글쓰기 가이드 (규칙의 방향만 참고, 문장은 옮기지 않음)
+
+- 토스 테크니컬 라이팅 가이드 (CC BY-NC-SA 4.0. 이 저장소에는 문장·예문을 넣지 않음)
+  https://technical-writing.dev/
+- 카카오디벨로퍼스 문서 가이드
+  https://developers.kakao.com/docs/ko/documentation-guideline/document-content-open
+- 쿠버네티스 한글화 가이드
+  https://kubernetes.io/ko/docs/contribute/localization_ko/
+- React 한국어 번역 지침
+  https://github.com/reactjs/ko.react.dev/blob/main/wiki/best-practices-for-translation.md
+- Mozilla 한국어 스타일 가이드
+  https://mozilla-l10n.github.io/styleguides/ko/
+- Google 개발자 문서 스타일 가이드 (영어)
+  https://developers.google.com/style/highlights
+- Conventional Commits 한국어판
+  https://www.conventionalcommits.org/ko/v1.0.0/
+- Keep a Changelog 한국어판
+  https://keepachangelog.com/ko/1.1.0/
+
+상황별 파일(업무 메일~회의록)에서 방향을 참고한 자료 (문장·예문은 옮기지 않음, 2026-12-08 확인)
+- 토스, 좋은 에러 메시지 원칙
+  https://toss.tech/article/how-to-write-error-message
+- 국립국어원 「공공언어 바로 쓰기」
+  https://www.korean.go.kr/front/etcData/etcDataView.do?etc_seq=699&mn_id=&pageIndex=1
+- 문화체육관광부, 개선이 필요한 공공언어 30선 (과도한 높임 표현)
+  https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22243
+- 연세대학교, 연구자를 위한 생성형 AI 활용 지침 (AI 사용 표기)
+  https://arch.yonsei.ac.kr/
+- Slack, 회의록 작성법
+  https://slack.com/intl/ko-kr/blog/productivity/how-to-write-corporate-meeting-minutes
+- 뉴스와이어, 보도자료 첫 문장 쓰기
+  https://blog.newswire.co.kr/?p=1872
+- 표시·광고, 광고성 정보 전송, 추천·보증, 개인정보 유출 통지 관련 규정
+  (법률 검토가 아니라 "고치지 않을 문구"를 정하는 데만 참고함)
+
+
+3. 일부러 가져오지 않은 자료
+
+- lsy041015/korean-humanizer: 라이선스가 없어 내용을 쓰지 않았습니다.
+- 국립국어원 자료(공공누리 제4유형 등): 문장과 예문을 옮기지 않았습니다.
+- KatFishNet 논문(CC BY-NC-ND 4.0): 본문과 표를 옮기지 않았습니다.
