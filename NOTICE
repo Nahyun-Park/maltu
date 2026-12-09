@@ -11,7 +11,7 @@ MIT License (LICENSE 파일 참고)
 
 - epoko77-ai/im-not-ai
   https://github.com/epoko77-ai/im-not-ai
-  참고: 신호 세기 구분, 고친 양이 너무 많으면 다시 보기
+  참고: 신호 세기 구분, 고친 양이 너무 많으면 다시 보기, 패턴을 종류별로 나누고 횟수 기준을 두는 방식(patterns.md), 고친 뒤 남은 패턴 다시 훑기
 
 - snflkd/fluent-korean
   https://github.com/snflkd/fluent-korean

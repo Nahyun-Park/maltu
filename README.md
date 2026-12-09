@@ -39,7 +39,7 @@ AI가 쓴 티, 번역한 티가 나는 한국어를 글의 상황에 맞는 말�
 | 마케팅·상세페이지 | 헤드라인, 상품 설명, 광고 문자 | [marketing.md](situations/marketing.md) |
 | 회의록·업무 메신저 | 회의록, 슬랙·팀즈 메시지, 스레드 답글 | [meeting.md](situations/meeting.md) |
 
-공통 원칙과 상황을 고르는 순서는 [SKILL.md](SKILL.md)에 있습니다. 상황을 말하지 않으면 파일 이름과 글 내용을 보고 고릅니다.
+어떤 글에나 쓰는 AI 티 패턴(글의 뼈대, 상투 표현, 번역투, 리듬)과 고치는 법은 [patterns.md](patterns.md)에, 지키는 것과 상황을 고르는 순서는 [SKILL.md](SKILL.md)에 있습니다. 상황을 말하지 않으면 파일 이름과 글 내용을 보고 고릅니다.
 
 ## 설치
 
